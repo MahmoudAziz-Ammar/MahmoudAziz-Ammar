@@ -165,15 +165,4 @@ Pipeline de scraping et transformation de données immobilières
 [![Portfolio](https://img.shields.io/badge/Voir_mon_portfolio-mahmoudaziz--ammar.github.io-black?style=for-the-badge&logo=vercel)](https://mahmoudaziz-ammar.github.io/)
 
 </div>
-EOF
-echo "done"
-Sortie
 
-done
-Terminé
-ou est le fichier .md
-
-16:06
-
-Vous n’avez plus de messages gratuits jusqu’à 19:40.
-Claude Fable 5 est actuellement indisponible.
